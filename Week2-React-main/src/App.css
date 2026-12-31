@@ -1,0 +1,58 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f3f4f6;
+}
+
+.app {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.app h1 {
+  color: #222;
+  margin-bottom: 25px;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-bottom: 35px;
+}
+
+nav a {
+  text-decoration: none;
+  background: #6c3de8;
+  color: white;
+  padding: 12px 22px;
+  border-radius: 8px;
+}
+
+nav a:hover {
+  background: #4e28b5;
+}
+
+.page {
+  background: white;
+  max-width: 600px;
+  margin: auto;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.page h1 {
+  color: #6c3de8;
+}
+
+.page p {
+  color: #555;
+  line-height: 1.6;
+}

@@ -1,0 +1,50 @@
+.container {
+  max-width: 750px;
+  margin: 30px auto;
+  padding: 30px;
+  text-align: center;
+  background: #f0f4ff;
+  border-radius: 15px;
+  color: #252b48;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  margin: 20px auto;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.card h2 {
+  color: #2541b2;
+}
+
+.card button,
+.container button {
+  background: #2541b2;
+  color: white;
+  border: none;
+  padding: 9px 15px;
+  margin: 8px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.nav {
+  display: flex;
+  justify-content: center;
+  gap: 35px;
+  padding: 20px;
+  background: #2541b2;
+}
+
+.nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.nav a:hover {
+  color: yellow;
+}
